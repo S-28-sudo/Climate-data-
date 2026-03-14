@@ -1,0 +1,13 @@
+climate_dashboard/
+│
+├── app.py              # Flask Backend
+├── data/
+│   └── sample_data.csv # Initial dataset
+├── static/
+│   ├── css/
+│   │   └── style.css   # Custom styling
+│   └── js/
+│       └── dashboard.js # Frontend logic & Plotly charts
+├── templates/
+│   └── index.html      # Main dashboard UI
+└── requirements.txt    # Python dependencies
